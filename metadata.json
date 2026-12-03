@@ -1,0 +1,6 @@
+{
+  "name": "NEXTWARD",
+  "description": "NEXTWARD — AI-Powered Career Operating System guiding students from career confusion to career clarity through an interconnected Career Intelligence Graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
